@@ -1,0 +1,4 @@
+{
+  "backend/tests/test_backend.py::test_get_listings": true,
+  "backend/tests/test_backend.py": true
+}
